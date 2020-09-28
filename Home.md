@@ -3,7 +3,7 @@ Welcome to the Recast wiki!
 # Recast
  Desktop podcast application
 
-> Version : 0.8  
+> Version : 0.9  
 > [Binary Release](https://github.com/MustafaHi/Recast/releases)  
 > [Change Log & Features](https://github.com/MustafaHi/Recast/wiki/Change-log-&-Features)  
 > [Dev Guide](https://github.com/MustafaHi/Recast/wiki/Dev-Guide)  
