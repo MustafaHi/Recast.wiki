@@ -1,3 +1,24 @@
+___15/08/2021_ - [Update 04 - v1.0](https://github.com/MustafaHi/Recast/commit/1f3f353d7a4542414d8a6b697260696ea8de6376)__  
+New:
+
+- Discover
+- Subscriptions update
+- Final Release, Better All Around
+
+[Download Release 1.0](https://github.com/MustafaHi/Recast/releases/tag/1.0)
+
+----
+
+___28/09/2020_ - [Update 03 - v0.9](https://github.com/MustafaHi/Recast/commit/20b7d60e389445a13af73507d43a5c4024b80f39)__  
+New:
+
+- Tray Player
+- Dark Theme
+
+[Download Release 0.9](https://github.com/MustafaHi/Recast/releases/tag/0.9)
+
+----
+
 ___23/08/2020_ - [Update 02 - v0.8](https://github.com/MustafaHi/Recast/commit/8efed56c3bddea2e04d014b632cea314329578bb)__  
 New:
 
