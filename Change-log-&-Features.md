@@ -2,7 +2,9 @@ ___15/08/2021_ - [Update 04 - v1.0](https://github.com/MustafaHi/Recast/commit/1
 New:
 
 - Discover
-- Subscriptions update
+- Subscriptions update & autolisting
+- Vertical flow
+- Remember last played podcast
 - Final Release, Better All Around
 
 [Download Release 1.0](https://github.com/MustafaHi/Recast/releases/tag/1.0)
