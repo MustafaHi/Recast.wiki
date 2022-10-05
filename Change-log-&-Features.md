@@ -1,3 +1,15 @@
+___05/10/2022_ - [Update 05 - v1.1](https://github.com/MustafaHi/Recast/commit/d8424a9c54619ce06787423b4ab2d8493f2bf3fb)__  
+New:
+
+- Linux support
+- Download fix
+- UI fix
+
+[Download Release 1.1](https://github.com/MustafaHi/Recast/releases/tag/1.1)
+
+----
+
+
 ___15/08/2021_ - [Update 04 - v1.0](https://github.com/MustafaHi/Recast/commit/1f3f353d7a4542414d8a6b697260696ea8de6376)__  
 New:
 
